@@ -1,10 +1,12 @@
-## **Sistema de Save**
+# **Jogo**
+
+<p><strong style="font-size: 20px;">Sistema de Save</strong></p>
 
 O jogo salva automaticamente seu progresso a cada click.
 
 ---
 
-## **Backup Manual**
+<p><strong style="font-size: 20px;">Backup Manual</strong></p>
 
 - Aperte **Windows + R**
 - Digite **"%appdata%"**
@@ -14,4 +16,6 @@ O jogo salva automaticamente seu progresso a cada click.
 ---
 
 > ⚠️ **Atenção:**  
-> <span style="background-color: #fff3cd; padding: 4px; border-radius: 4px;">Não edite o arquivo "score.dat", pois pode corromper seus dados.</span>
+> <div style="background-color: #fff3cd; padding: 10px; border-radius: 8px;">
+> Não edite o arquivo "score.dat", pois pode corromper seus dados.
+> </div>
